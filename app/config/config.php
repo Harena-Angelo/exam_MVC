@@ -1,7 +1,7 @@
 <?php
 
 return [
-    'db_dsn' => 'mysql:host=localhost;dbname=exam_mvc;charset=utf8mb4',
+    'db_dsn' => 'mysql:host=127.0.0.1;port=3306;dbname=exam_mvc;charset=utf8mb4',
     'db_user' => 'root',
     'db_password' => '',
 
