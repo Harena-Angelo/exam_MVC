@@ -13,57 +13,57 @@
 
 ## Identification du groupe
 
-| Champ | Valeur |
-|---|---|
-| Étudiant 1 : nom, prénom | |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
-| Étudiant 2 : nom, prénom | |
-| Étudiant 2 : numéro étudiant | |
-| Étudiant 2 : user Git | |
-| SGBD choisi (MySQL ou PostgreSQL) | |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Champ                             | Valeur                                        |
+| --------------------------------- | --------------------------------------------- |
+| Étudiant 1 : nom, prénom          | BAKO Nomenjanahary Harena Angelo              |
+| Étudiant 1 : numéro étudiant      | ETU004962                                     |
+| Étudiant 1 : user Git             | Harena-Angelo                                 |
+| Étudiant 2 : nom, prénom          | RANDRANAIVOSOA Safidiniaina                   |
+| Étudiant 2 : numéro étudiant      | ETU004945                                     |
+| Étudiant 2 : user Git             | safidiniaina-web                              |
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL                                         |
+| Lien du dépôt Git                 | https://github.com/Harena-Angelo/exam_MVC.git |
+| Date de dernière mise à jour      |                                               |
 
 ## Avancement global
 
-| Partie | Progression (cases cochées / total) |
-|---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| Partie                                 | Progression (cases cochées / total) |
+| -------------------------------------- | ----------------------------------- |
+| 0. Préparation                         | 6/ 6                                |
+| 1. Conception de la base               | 4/ 8                                |
+| 2. Jeu de données de test              | / 6                                 |
+| 3. Saisie des tournées                 | / 5                                 |
+| 4. Requêtes : bénéfices et rentabilité | / 6                                 |
+| 5. Pannes et disponibilité             | / 5                                 |
+| 6. Salaire des livreurs                | / 7                                 |
+| 7. Application web (Flight MVC)        | / 7                                 |
+| 8. Finalisation                        | / 5                                 |
 
 ---
 
 ## 0. Préparation
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| ✔   | Tâche                                                                      | Qui                    | Statut | Remarque                                     |
+| --- | -------------------------------------------------------------------------- | ---------------------- | ------ | -------------------------------------------- |
+| [x] | Dépôt Git créé et partagé avec l'enseignant                                | angelo                 | Fait   |                                              |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | safidiniaina           | Fait   |                                              |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`)        | safidiniaina           | Fait   |                                              |
+| [x] | Connexion à la base configurée et testée                                   | angelo                 | Fait   | on utilise maintenant mysql mais pas sqllite |
+| [x] | Répartition des tâches entre les deux membres du binôme                    | angelo                 | Fait   |                                              |
+| [x] | Lecture complète du sujet et liste des questions au besoin                 | safidiniaina et angelo | Fait   |                                              |
 
 ## 1. Conception de la base de données
 
-| ✔ | Tâche | Qui | Statut | Remarque |
-|---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| ✔    | Tâche                                                                                              | Qui          | Statut  | Remarque |
+| ---- | -------------------------------------------------------------------------------------------------- | ------------ | ------- | -------- |
+| [ ]  | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | angelo       | bloqué  |          |
+| [ ]  | Modèle conceptuel de données (MCD) dessiné                                                         | safidiniaina | bloqué  |          |
+| [ ]  | Modèle logique de données (MLD) rédigé                                                             | angelo       | bloqué  |          |
+| [x]  | Tables de référence : motos, livreurs, dépôts, zones de livraison                                  | angelo       | Fait    |          |
+| [ ]  | Distance en km définie par couple (dépôt de départ, zone de livraison)                             | safidiniaina | À faire |          |
+| [x]  | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone                    | safidiniaina | Fait    |          |
+| [ x] | Table des pannes de moto (date de début, date de fin)                                              | safidiniaina | Fait    |          |
+| [x ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés)          | angelo       | Fait    |          |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
