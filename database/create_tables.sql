@@ -41,3 +41,14 @@ CREATE TABLE tournees (
     FOREIGN KEY (livreur_id) REFERENCES livreurs(id),
     FOREIGN KEY (trajet_id)  REFERENCES trajets(id)
 );
+
+
+CREATE TABLE pannes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    moto_id INT NOT NULL,
+    date_debut DATE NOT NULL,
+    date_fin DATE NOT NULL,
+    motif VARCHAR(255),
+    CHECK (date_fin >= date_debut),
+    FOREIGN KEY (moto_id) REFERENCES motos(id)
+);
