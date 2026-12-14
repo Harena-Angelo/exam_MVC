@@ -26,3 +26,18 @@ CREATE TABLE zones_livraison (
     id INT AUTO_INCREMENT PRIMARY KEY,
     nom VARCHAR(100) NOT NULL UNIQUE
 );
+
+CREATE TABLE tournees (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    moto_id INT NOT NULL,
+    livreur_id INT NOT NULL,
+    trajet_id INT NOT NULL,
+    date_debut DATETIME NOT NULL,
+    date_fin DATETIME NOT NULL,
+    recette DECIMAL(12,2) NOT NULL,
+    carburant DECIMAL(12,2) NOT NULL,
+    CHECK (date_fin > date_debut),
+    FOREIGN KEY (moto_id)    REFERENCES motos(id),
+    FOREIGN KEY (livreur_id) REFERENCES livreurs(id),
+    FOREIGN KEY (trajet_id)  REFERENCES trajets(id)
+);
