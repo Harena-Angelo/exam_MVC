@@ -52,3 +52,24 @@ CREATE TABLE pannes (
     CHECK (date_fin >= date_debut),
     FOREIGN KEY (moto_id) REFERENCES motos(id)
 );
+
+CREATE TABLE parametres_salaire (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    id_moto INT NOT NULL,
+
+    versement_minimum DECIMAL(12,2) NOT NULL,
+
+    taux_bas DECIMAL(5,2) NOT NULL DEFAULT 8.00,
+    taux_haut DECIMAL(5,2) NOT NULL DEFAULT 25.00,
+
+    date_application DATE NOT NULL,
+
+    FOREIGN KEY (id_moto) REFERENCES motos(id),
+
+    UNIQUE (id_moto, date_application),
+
+    CHECK (versement_minimum >= 0),
+    CHECK (taux_bas >= 0 AND taux_bas <= 100),
+    CHECK (taux_haut >= 0 AND taux_haut <= 100)
+);
